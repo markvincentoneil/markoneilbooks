@@ -8,3 +8,6 @@
 
 /* v0.2.1: explicit responsive image limits */
 img{max-width:100%;height:auto}.hero-grid>*{min-width:0}.hero-cover{width:280px;max-width:100%;height:auto;transform:none}.book-thumb{width:120px;max-width:100%}.back-preview img{width:400px;max-width:100%}.author-photo{width:180px;max-width:100%}.hero{padding:clamp(32px,5vw,65px) 0}@media(max-width:700px){.hero-cover{width:210px}.book-thumb{width:100px}.back-preview img{width:280px}.author-photo{width:150px}}
+
+/* v0.2.2: crop excess headroom without altering original */
+.author-photo{aspect-ratio:1/1;object-fit:cover;object-position:center bottom;height:auto;}
