@@ -11,3 +11,5 @@ img{max-width:100%;height:auto}.hero-grid>*{min-width:0}.hero-cover{width:280px;
 
 /* v0.2.2: crop excess headroom without altering original */
 .author-photo{aspect-ratio:1/1;object-fit:cover;object-position:center bottom;height:auto;}
+
+.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}.story-grid article{padding:24px;background:#fff9;border-top:4px solid #d3a91c}.paper .button{color:var(--deep)}@media(max-width:700px){.story-grid{grid-template-columns:1fr}}
